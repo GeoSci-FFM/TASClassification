@@ -77,7 +77,7 @@ st.markdown("""
 # Footer for code link
 st.markdown("""
 ### :blue[The entire code is available at:]
-[Add GitHub Link Here](#)
+[https://github.com/GeoSci-FFM/TASClassification](#)
 """)
 # st.header(':blue[Using TAS Classifier]')
 # st.subheader('Introduction')
